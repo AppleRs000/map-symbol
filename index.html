@@ -20,7 +20,7 @@ button:disabled{cursor:default}
 .ng{background:#ddd;border-color:#777}
 #msg{font-size:1.2rem;font-weight:bold;min-height:2em;margin:10px}
 .zukan{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
-.zukan div{background:#fff;border-radius:12px;padding:8px;font-size:.85rem}
+.zukan div{background:#fff;border-radius:12px;padding:8px;font-size:.8rem}
 .zukan .sym{width:64px;height:64px}
 svg{fill:none;stroke:#111;stroke-width:6;stroke-linecap:round;stroke-linejoin:round}
 svg text{fill:#111;stroke:none;text-anchor:middle;font-weight:bold}
@@ -52,7 +52,18 @@ const S=[
 ["広葉樹林",'<circle cx="50" cy="42" r="28"/><path d="M50 70V88H75"/>'],
 ["針葉樹林",'<path d="M20 75L50 20L80 75M50 75V92H75"/>'],
 ["温泉",'<path d="M25 52C0 65 10 90 50 90S100 65 75 52M32 15Q45 28 32 42T34 68M50 10Q63 24 50 38T52 68M68 15Q81 28 68 42T70 68"/>'],
-["灯台",'<circle cx="50" cy="50" r="18"/><circle cx="50" cy="50" r="4"/><path d="M50 8V24M50 76V92M8 50H24M76 50H92"/>']
+["灯台",'<circle cx="50" cy="50" r="18"/><circle cx="50" cy="50" r="4"/><path d="M50 8V24M50 76V92M8 50H24M76 50H92"/>'],
+["JR線（複線以上）",'<path d="M4 50H96" stroke-width="16"/><path d="M22 50H40M60 50H78" stroke="#fff" stroke-width="5"/>'],
+["JR線（単線）",'<path d="M4 50H96" stroke-width="16"/><path d="M24 50H76" stroke="#fff" stroke-width="5"/>'],
+["JR線以外（複線以上）",'<path d="M4 50H96" stroke-width="4"/><path d="M22 36V64M31 36V64M47 36V64M56 36V64M71 36V64M80 36V64" stroke-width="4"/>'],
+["JR線以外（単線）",'<path d="M4 50H96" stroke-width="4"/><path d="M22 36V64M50 36V64M78 36V64" stroke-width="4"/>'],
+["墓地",'<path d="M50 22V68M26 68H74"/>'],
+["噴火口・噴気口",'<path d="M40 12H88M34 28H74M28 44H62M22 60H52"/><path d="M14 64C14 96 86 96 86 64"/>'],
+["採鉱地",'<path d="M18 28L82 92M82 28L18 92"/><path d="M10 24L26 10L36 20L20 34ZM90 24L74 10L64 20L80 34Z" fill="#111"/>'],
+["城跡",'<path d="M20 88V42H38V18H62V42H80V88"/>'],
+["史跡・名勝・天然記念物",'<g fill="#111" stroke="none"><circle cx="62" cy="22" r="11"/><circle cx="24" cy="76" r="11"/><circle cx="78" cy="76" r="11"/></g>'],
+["港湾",'<circle cx="50" cy="16" r="9"/><path d="M50 25V86M38 36H62M12 62Q22 90 50 88Q78 90 88 62M12 62L12 80M12 62L30 66M88 62L88 80M88 62L70 66"/>'],
+["漁港",'<circle cx="50" cy="16" r="10" fill="#111"/><path d="M50 26V86M12 62Q22 90 50 88Q78 90 88 62M12 62L12 80M12 62L30 66M88 62L88 80M88 62L70 66"/>']
 ];
 const DIR=["北","北東","東","南東","南","南西","西","北西"];
 const app=document.getElementById("app");
